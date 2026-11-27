@@ -30,6 +30,8 @@ PCA ingests notes from multiple sources into a local SQLite knowledge store, aut
 
 A FastAPI server exposes a REST API (`/nodes`, `/review/*`, `/stats`) alongside a LangGraph agent (`AgentReasoner`) that drives the begin → question → submit → evaluate loop. A background review loop and a file watcher (watchdog) keep the SQLite knowledge store in sync with source notes. A React + Vite dashboard talks to the server for reviewing and browsing knowledge nodes.
 
+**Live:** a review-only instance runs at [pca.duoli.dev](https://pca.duoli.dev) (basic-auth protected), ingesting the `wiki/` output of my PKG-Wiki Obsidian vault via a one-way sync from this laptop.
+
 ## Knowledge Sources
 
 Three independent ingestion sources, usable together: a generic Markdown directory, a Notion export, or an Obsidian/PKG-Wiki vault (where PKG-Wiki's `raw/` holds source notes and its `wiki/` output is what PCA actually ingests).
