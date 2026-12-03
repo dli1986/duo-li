@@ -29,6 +29,7 @@ A static, one-page-per-topic companion to [llama2.c](https://github.com/karpathy
 - Training engineering: `pin_memory`/`non_blocking` as a real DMA hardware constraint, `configurator.py`'s deliberately "ugly" design choice
 - Full nanoGPT-vs-llama2.c comparison table across 12 dimensions
 - An honest "learning status" page listing what hasn't been studied yet (`run.c` sampling internals, LR scheduler, autograd) — no fabricated coverage
+- AI-infra topic page: an interactive [LLM inference map](/llama2c-learning/inference-map.html) that scales `run.c`'s single-request loop up to inference serving — prefill vs decode, KV cache sizing, batching and continuous batching, PagedAttention, FlashAttention — with the matching llama.cpp flags and `run.c` line anchors
 
 ## Lessons Learned
 
