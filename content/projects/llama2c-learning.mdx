@@ -30,6 +30,7 @@ A static, one-page-per-topic companion to [llama2.c](https://github.com/karpathy
 - Full nanoGPT-vs-llama2.c comparison table across 12 dimensions
 - An honest "learning status" page listing what hasn't been studied yet (`run.c` sampling internals, LR scheduler, autograd) — no fabricated coverage
 - AI-infra topic page: an interactive [LLM inference map](/llama2c-learning/inference-map.html) that scales `run.c`'s single-request loop up to inference serving — prefill vs decode, KV cache sizing, batching and continuous batching, PagedAttention, FlashAttention — with the matching llama.cpp flags and `run.c` line anchors
+- Hand-calc worksheet: [Llama-3 8B Q4_0 on an 8 GB GPU with 8 concurrent agents](/llama2c-learning/hand-calc-llama3-8b.html) — VRAM budget (weights / KV cache / compute buffer) and prefill/decode upper bounds worked out in plain text and turned into llama.cpp flags, with my original notes shown next to the corrected version
 
 ## Lessons Learned
 
